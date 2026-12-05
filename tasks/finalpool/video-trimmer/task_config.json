@@ -1,0 +1,1 @@
+{"task_name":"video-trimmer","implementor":"haoze","status":"implemented","source_branch":"haoze","needed_mcp_servers":["github","notion"],"needed_local_tools":["claim_done","local_python_execute"],"task_docs":["docs/task.md","docs/agent_system_prompt.md"],"pool_path":"tasks/finalpool/video-trimmer"}

@@ -1,0 +1,1 @@
+{"task_name":"email-classification-system","implementor":"jl_dev","status":"implemented","source_branch":"jl_dev","needed_mcp_servers":["github","notion"],"needed_local_tools":["claim_done","local_python_execute"],"task_docs":["docs/task.md","docs/agent_system_prompt.md"],"pool_path":"tasks/finalpool/email-classification-system"}
