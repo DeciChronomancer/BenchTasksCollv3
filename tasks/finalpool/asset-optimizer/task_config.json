@@ -1,0 +1,1 @@
+{"task_name":"asset-optimizer","implementor":"yuxuan-dev","status":"implemented","source_branch":"yuxuan-dev","needed_mcp_servers":["github","notion"],"needed_local_tools":["claim_done","local_python_execute"],"task_docs":["docs/task.md","docs/agent_system_prompt.md"],"pool_path":"tasks/finalpool/asset-optimizer"}
